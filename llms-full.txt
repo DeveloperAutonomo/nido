@@ -15,7 +15,7 @@ The devices connect with a QR code, no sign-up.
 
 - Alert if the baby climbs out of the crib: Outline the crib on the screen once. If the baby climbs out, you get an alert right away.
 - Cry and motion alerts: Crying, loud sounds, motion and out-of-crib detection, with an alert right away. A clip of each event shows what happened.
-- At home and over the internet: At home directly over Wi‑Fi. Away from home through our server, end-to-end encrypted, anywhere in the world.
+- Live streaming anywhere in the world: At home directly over Wi‑Fi. Away from home through our server, end-to-end encrypted, anywhere in the world.
 - On Apple Watch, Apple TV and Mac: Alerts, sound and video on Apple Watch. All rooms on the TV screen. The full app on a Mac.
 - Multiple cameras on one screen: One phone per room, all on one screen. Watch on a phone, tablet, Mac, Apple Watch and Apple TV.
 - Runs all night: Video quality adjusts automatically. No video is sent when nobody is watching. The phone doesn't overheat.
