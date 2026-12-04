@@ -23,4 +23,4 @@ User-agent: cohere-ai
 User-agent: Bytespider
 Allow: /
 
-Sitemap: https://developerautonomo.github.io/nido/sitemap.xml
+Sitemap: https://nidomonitor.cc/sitemap.xml

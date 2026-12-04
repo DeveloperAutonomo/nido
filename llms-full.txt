@@ -33,15 +33,15 @@ The devices connect with a QR code, no sign-up.
 
 - No account. End-to-end encryption. Recordings stay on the device, not in the cloud.
 - Recordings of events stay on the baby station and on the parents' devices. Away from home, video passes through our server end-to-end encrypted: the server can't see it and doesn't store it.
-- Full policy: https://developerautonomo.github.io/nido/en-US/privacy.html
+- Full policy: https://nidomonitor.cc/en-US/privacy.html
 
 ## Links
 
-- Home: https://developerautonomo.github.io/nido/en-US/
-- Support and contact: https://developerautonomo.github.io/nido/en-US/support.html (autonomo.developer@proton.me)
-- Privacy policy: https://developerautonomo.github.io/nido/en-US/privacy.html
+- Home: https://nidomonitor.cc/en-US/
+- Support and contact: https://nidomonitor.cc/en-US/support.html (autonomo.developer@proton.me)
+- Privacy policy: https://nidomonitor.cc/en-US/privacy.html
 - App Store: coming soon (app id 6839413366)
-- Other languages: https://developerautonomo.github.io/nido/ (pages at https://developerautonomo.github.io/nido/<language>/, e.g. https://developerautonomo.github.io/nido/de-DE/, https://developerautonomo.github.io/nido/ja/)
+- Other languages: https://nidomonitor.cc/ (pages at https://nidomonitor.cc/<language>/, e.g. https://nidomonitor.cc/de-DE/, https://nidomonitor.cc/ja/)
 
 ## Frequently asked questions
 
