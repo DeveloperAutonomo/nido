@@ -17,6 +17,7 @@ nav a.on{background:var(--primary);color:var(--text)}
 h1{font-size:clamp(32px,6vw,52px);line-height:1.12;margin:28px 0 14px}
 h2{font-size:21px;margin:30px 0 8px}
 .lead{font-size:20px;color:var(--sub);max-width:640px}
+.how{max-width:640px;margin:30px 0 0}.how h2{font-size:22px;margin:0 0 10px}.how ol{margin:0 0 8px;padding-inline-start:22px}.how li{margin:4px 0}.how p{margin:0;color:var(--sub)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:30px 0}
 .card{background:rgba(33,36,77,.9);border:1px solid rgba(78,73,137,.6);border-radius:22px;padding:18px 20px}
 .card h3{margin:0 0 6px;font-size:18px}
