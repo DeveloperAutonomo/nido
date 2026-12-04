@@ -1,0 +1,188 @@
+# Nido Baby Monitor
+
+> Nido turns an old phone or tablet into a video or audio baby monitor. No separate camera needed.
+
+Nido is a baby monitor app for parents (App Store category: Lifestyle). It runs on phones, tablets, Mac, Apple Watch and Apple TV. Nido is not a medical device and does not replace adult supervision.
+
+## How it works
+
+1. Install Nido on two devices.
+2. Place one by the crib: it becomes the camera and microphone.
+3. Watch and listen to your baby on the other one. At home over Wi‑Fi, away from home over the internet.
+The devices connect with a QR code, no sign-up.
+
+## Features
+
+- Alert if the baby climbs out of the crib: Outline the crib on the screen once. If the baby climbs out, you get an alert right away.
+- Cry and motion alerts: Crying, loud sounds, motion and out-of-crib detection, with an alert right away. A clip of each event shows what happened.
+- At home and over the internet: At home directly over Wi‑Fi. Away from home through our server, end-to-end encrypted, anywhere in the world.
+- On Apple Watch, Apple TV and Mac: Alerts, sound and video on Apple Watch. All rooms on the TV screen. The full app on a Mac.
+- Multiple cameras on one screen: One phone per room, all on one screen. Watch on a phone, tablet, Mac, Apple Watch and Apple TV.
+- Runs all night: Video quality adjusts automatically. No video is sent when nobody is watching. The phone doesn't overheat.
+- Privacy: No account. End-to-end encryption. Recordings stay on the device, not in the cloud.
+- History and sleep statistics: Audio and video clips of every event, notes, sleep by night, week and month.
+
+## Requirements
+
+- Baby station (the camera by the crib): any phone or tablet with iOS 13 or later.
+- Watching: a phone or tablet with iOS 15 or later, a Mac with macOS 13 or later, Apple Watch with watchOS 9 or later (paired with the phone), Apple TV with tvOS 17 or later.
+- Adding a device: both devices on the same Wi‑Fi (QR code). Then at home over Wi‑Fi, away from home over the internet.
+- Languages: English, العربية, Dansk, Deutsch, Español, Suomi, Français, עברית, Italiano, 日本語, 한국어, Nederlands, Norsk bokmål, Polski, Português (Brasil), Русский, Svenska, Türkçe, Українська, 简体中文, 繁體中文.
+
+## Privacy
+
+- No account. End-to-end encryption. Recordings stay on the device, not in the cloud.
+- Recordings of events stay on the baby station and on the parents' devices. Away from home, video passes through our server end-to-end encrypted: the server can't see it and doesn't store it.
+- Full policy: https://developerautonomo.github.io/nido/en-US/privacy.html
+
+## Links
+
+- Home: https://developerautonomo.github.io/nido/en-US/
+- Support and contact: https://developerautonomo.github.io/nido/en-US/support.html (autonomo.developer@proton.me)
+- Privacy policy: https://developerautonomo.github.io/nido/en-US/privacy.html
+- App Store: coming soon (app id 6839413366)
+- Other languages: https://developerautonomo.github.io/nido/ (pages at https://developerautonomo.github.io/nido/<language>/, e.g. https://developerautonomo.github.io/nido/de-DE/, https://developerautonomo.github.io/nido/ja/)
+
+## Frequently asked questions
+
+### Do I need a separate camera?
+
+No. One phone or tablet stays by the crib and works as the camera and microphone. You watch and listen on another device.
+
+### Which devices can be the baby camera?
+
+Any phone or tablet with iOS 13 or later, so an old phone works too. To watch, use a phone or tablet with iOS 15 or later, a Mac with macOS 13 or later, an Apple Watch with watchOS 9 or later paired with your phone, or an Apple TV with tvOS 17 or later.
+
+### Does it work away from home or without Wi‑Fi?
+
+At home the devices connect directly over your Wi‑Fi. Away from home, video, sound and alerts reach you over the internet, on mobile data or any Wi‑Fi, end-to-end encrypted. Switching is automatic. To add a new device, both devices must be on the same Wi‑Fi.
+
+### How many cameras and viewers can I use?
+
+Put a phone in each room: all cameras appear on one screen. Several family members can watch at the same time on phones, tablets, a Mac, Apple Watch and Apple TV.
+
+### Is video stored on a server?
+
+No. Recordings of events stay on the baby station and on the parents' devices. Away from home, video passes through our server end-to-end encrypted: the server can't see it and doesn't store it.
+
+### Will I hear alerts with my phone locked?
+
+Yes. Keep the app open in the background with the sound on, and allow notifications. Sound from the nursery keeps playing on the lock screen.
+
+### Why must the baby station stay on screen and on the charger?
+
+iOS stops the camera when an app goes to the background, so the baby station keeps its screen on (it dims itself). Monitoring all night uses a lot of power, so keep it plugged in. Video quality adjusts automatically. No video is sent when nobody is watching. The phone doesn't overheat.
+
+### Do I need an account?
+
+The devices connect with a QR code, no sign-up.
+
+## Support
+
+Questions, problems or ideas — write to us and we'll answer within two working days.
+
+### How do I set it up?
+
+Install Nido on your phone and on the old iPhone. On your phone create a family and tap Add a baby station; on the old iPhone tap Use this phone as a baby station and scan the code. Both devices must be on the same Wi‑Fi.
+
+### Do I need an account? Can I watch away from home?
+
+No account is needed. At home Nido works directly over your Wi‑Fi, without any server. Away from home, with Premium or during the 5 free days, sound, video and alarms reach you over the internet through our server, end-to-end encrypted, with nothing to set up.
+
+### Will I hear alerts with my phone locked?
+
+Yes. Keep the app open in the background with the sound on, and allow notifications. Sound from the nursery keeps playing on the lock screen.
+
+### Why must the baby station stay on screen and on the charger?
+
+iOS stops the camera when an app goes to the background, so the baby station keeps its screen on (it dims itself). Monitoring all night uses a lot of power, so keep it plugged in.
+
+### How do I change the app's language?
+
+Open Settings and tap Language. Pick a language, then close the app in the app switcher and open it again.
+
+### How do I restore a purchase on a new phone?
+
+Open Settings → Premium and tap Restore purchases. A purchase shared with Family Sharing works for everyone in your Apple family.
+
+### How do I cancel a subscription?
+
+Open Settings on your iPhone, tap your name, then Subscriptions, and choose Nido. Cancel at least 24 hours before the period ends.
+
+### Is Nido a medical device?
+
+No. Nido helps you keep an ear and an eye on your child but does not replace adult supervision and doesn't measure breathing or other vital signs.
+
+## Privacy Policy
+
+Last updated: 3 December 2026
+
+### The short version
+
+Nido has no accounts. At home your family's devices connect directly over your Wi‑Fi. For families with Premium or in their 5 free days, the devices also connect to our server, so that you can listen and watch away from home and alarms reach your phone even when Nido is closed. Sound, video, recordings, notes and names are end-to-end encrypted: the server passes them on but can't read them, and we never receive them. The server keeps only the technical data listed below. Ads from Google collect some data as described below; with Premium there are no ads.
+
+### What stays on your devices
+
+• Sound and video from the baby station, and short recordings of events, saved on the baby station and on the parents' devices that play them.
+• Family details you enter: family and parent names, children's names, birth dates, height and weight, avatars or photos you choose.
+• Events, notes, tags and sleep statistics.
+• Settings and the family's security key (in the device's Keychain).
+This data is sent only between devices that joined your family by scanning its QR code: at home directly over the local network, encrypted with TLS; away from home through our server, end-to-end encrypted. It is never stored on our server or sent to anyone else, and Nido makes no backups to any cloud.
+
+### Our server
+
+For families with Premium, or until their 5 free days are over, the family's devices connect to our server (Hetzner, Helsinki, Finland) over an encrypted connection (TLS). Whatever the devices send each other through it is also end-to-end encrypted with keys made from the family's key, which the server never has. When a parent's device is at home, sound and video go directly over Wi‑Fi.
+The server stores:
+• a random ID for the family and for each of its devices, each device's role (parent or baby station) and public keys;
+• the IDs of devices removed from the family, so they can't rejoin by themselves;
+• each parent phone's push notification token and its alarm settings;
+• the date until which the family's Premium is valid and the start of its free days;
+• for each alarm: a random ID, its kind (such as sound, motion or station offline) and the time, for 24 hours;
+• how much data passed through for the family each day, for 30 days.
+It stores no names, recordings, notes, photos or IP addresses. Your IP address is used only while you are connected, to limit connection attempts. The server's logs record only kinds of events and counts, without IDs or addresses, and are kept for 7 days. Backup copies of the server's database are kept on the same server for 7 days.
+
+### Alarms through Apple
+
+When a baby station raises an alarm, it sends our server the alarm's random ID, kind and time, and the details (such as the room and the child) encrypted so that only your family's phones can read them. The server sends each parent phone a push notification through Apple Push Notification service: a general text such as "Alarm at the baby station", the alarm's kind, random IDs and the encrypted details. Nido on your phone decrypts the details and shows them. Names never reach our server or Apple.
+
+### Protection against misuse
+
+To keep the server for real copies of Nido and to stop repeated free days, Nido uses Apple's services. When a parent's phone first registers the family on our server, Apple's App Attest confirms that the request comes from a genuine copy of Nido. When the free days start, the phone sends our server a DeviceCheck token, and the server asks Apple to check and set one mark for that phone ("free days already used"); the server doesn't store the token.
+
+### Permissions
+
+• Microphone: to hear the room and to let a parent talk to the baby.
+• Camera: for the video monitor and to scan family QR codes.
+• Local network: to connect the family's devices to each other.
+• Notifications: for alarms, also when Nido is closed or you are away from home.
+• Add to Photos: only when you save a recording yourself.
+• Tracking (App Tracking Transparency): asked before ads are first shown, so they can be more relevant; you can say no, ads still appear.
+
+### Ads
+
+Nido can show ads served by Google AdMob, never on the baby station, in live view or during alarms. In the EEA, the UK and Switzerland you are first asked for consent. Google may collect the device's advertising identifier (only if you allow tracking) or other device identifiers, an approximate location derived from the IP address, information about ad views and taps, and diagnostic data such as crash logs and performance. Google uses it to show, measure and limit ads. See Google's policy: https://policies.google.com/privacy and how Google uses data from partners' apps: https://policies.google.com/technologies/partner-sites. With Premium no ads are shown, and then no data is collected for ads.
+
+### Purchases
+
+Premium is bought through Apple, which handles the payment; we never see your payment details or Apple ID. To unlock Premium on our server, the phone that bought it sends Apple's signed record of the purchase (the product, its dates and Apple's transaction number). The server checks Apple's signature and keeps only the date until which Premium is valid.
+
+### Children
+
+Nido is an app for parents and caregivers. Pictures and sounds of children stay on the family's devices; away from home they pass through our server end-to-end encrypted, so we can't see or hear them. We don't collect children's names, ages or other personal details.
+
+### Keeping and deleting data
+
+On your devices, data stays until you delete it: erase recordings on a baby station, remove a device or a child in Family, leave the family, or delete the app. Removing a device from the family changes the family's key, so the device can no longer connect, and its entry and push token on our server are deleted at once (if the parent's phone is offline at that moment, as soon as it connects again).
+On the server, alarm IDs are deleted after 24 hours, data counts after 30 days, and a push token after 60 days without being renewed or as soon as Apple reports it invalid. When a parent leaves the family, that phone's entry and push token are deleted. When the last parent leaves, the family is deleted, and with it everything the server keeps for it: random IDs, public keys, push tokens, the IDs of removed devices, data counts and the Premium date. A family that no device has connected to for 180 days is deleted the same way, unless its Premium is still valid. Only the start of the family's free days stays, under its former random ID, so that free days can't be started again; it contains no names or contact details.
+
+### Your rights
+
+Our server holds no names, email addresses or other contact details, only random IDs, keys and push tokens, so we can't tell which entry belongs to you. You control your data in the app: removing a device in Family deletes its entry and push token on the server, leaving the family deletes your phone's entry, and when the last parent leaves, the family's whole entry is deleted. A family that stops using the server is deleted automatically after 180 days without connections, unless its Premium is still valid. For the data Google collects for ads, turn off tracking in iOS Settings → Privacy & Security → Tracking, use Google's controls at https://myadcenter.google.com, or get Premium, which has no ads. You can always contact us with questions.
+
+### Changes
+
+If this policy changes, we'll update this page and the date above. Significant changes will also be mentioned in the app's release notes.
+
+### Contact
+
+Email: autonomo.developer@proton.me

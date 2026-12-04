@@ -1,0 +1,48 @@
+# Nido Baby Monitor
+
+> Nido turns an old phone or tablet into a video or audio baby monitor. No separate camera needed.
+
+Nido is a baby monitor app for parents (App Store category: Lifestyle). It runs on phones, tablets, Mac, Apple Watch and Apple TV. Nido is not a medical device and does not replace adult supervision.
+
+## How it works
+
+1. Install Nido on two devices.
+2. Place one by the crib: it becomes the camera and microphone.
+3. Watch and listen to your baby on the other one. At home over Wi‑Fi, away from home over the internet.
+The devices connect with a QR code, no sign-up.
+
+## Features
+
+- Alert if the baby climbs out of the crib: Outline the crib on the screen once. If the baby climbs out, you get an alert right away.
+- Cry and motion alerts: Crying, loud sounds, motion and out-of-crib detection, with an alert right away. A clip of each event shows what happened.
+- At home and over the internet: At home directly over Wi‑Fi. Away from home through our server, end-to-end encrypted, anywhere in the world.
+- On Apple Watch, Apple TV and Mac: Alerts, sound and video on Apple Watch. All rooms on the TV screen. The full app on a Mac.
+- Multiple cameras on one screen: One phone per room, all on one screen. Watch on a phone, tablet, Mac, Apple Watch and Apple TV.
+- Runs all night: Video quality adjusts automatically. No video is sent when nobody is watching. The phone doesn't overheat.
+- Privacy: No account. End-to-end encryption. Recordings stay on the device, not in the cloud.
+- History and sleep statistics: Audio and video clips of every event, notes, sleep by night, week and month.
+
+## Requirements
+
+- Baby station (the camera by the crib): any phone or tablet with iOS 13 or later.
+- Watching: a phone or tablet with iOS 15 or later, a Mac with macOS 13 or later, Apple Watch with watchOS 9 or later (paired with the phone), Apple TV with tvOS 17 or later.
+- Adding a device: both devices on the same Wi‑Fi (QR code). Then at home over Wi‑Fi, away from home over the internet.
+- Languages: English, العربية, Dansk, Deutsch, Español, Suomi, Français, עברית, Italiano, 日本語, 한국어, Nederlands, Norsk bokmål, Polski, Português (Brasil), Русский, Svenska, Türkçe, Українська, 简体中文, 繁體中文.
+
+## Privacy
+
+- No account. End-to-end encryption. Recordings stay on the device, not in the cloud.
+- Recordings of events stay on the baby station and on the parents' devices. Away from home, video passes through our server end-to-end encrypted: the server can't see it and doesn't store it.
+- Full policy: https://developerautonomo.github.io/nido/en-US/privacy.html
+
+## Links
+
+- Home: https://developerautonomo.github.io/nido/en-US/
+- Support and contact: https://developerautonomo.github.io/nido/en-US/support.html (autonomo.developer@proton.me)
+- Privacy policy: https://developerautonomo.github.io/nido/en-US/privacy.html
+- App Store: coming soon (app id 6839413366)
+- Other languages: https://developerautonomo.github.io/nido/ (pages at https://developerautonomo.github.io/nido/<language>/, e.g. https://developerautonomo.github.io/nido/de-DE/, https://developerautonomo.github.io/nido/ja/)
+
+## Optional
+
+- Full text of the site in English: https://developerautonomo.github.io/nido/llms-full.txt
