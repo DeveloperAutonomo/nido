@@ -40,7 +40,7 @@ The devices connect with a QR code, no sign-up.
 - Home: https://nidomonitor.cc/en-US/
 - Support and contact: https://nidomonitor.cc/en-US/support.html (autonomo.developer@proton.me)
 - Privacy policy: https://nidomonitor.cc/en-US/privacy.html
-- App Store: coming soon (app id 6839413366)
+- App Store: https://apps.apple.com/app/id6839413366
 - Other languages: https://nidomonitor.cc/ (pages at https://nidomonitor.cc/<language>/, e.g. https://nidomonitor.cc/de-DE/, https://nidomonitor.cc/ja/)
 
 ## Frequently asked questions
