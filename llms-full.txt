@@ -43,6 +43,17 @@ The devices connect with a QR code, no sign-up.
 - App Store: https://apps.apple.com/app/id6839413366
 - Other languages: https://nidomonitor.cc/ (pages at https://nidomonitor.cc/<language>/, e.g. https://nidomonitor.cc/de-DE/, https://nidomonitor.cc/ja/)
 
+## Guides
+
+- [How to turn an old iPhone into a baby monitor](https://nidomonitor.cc/en-US/old-phone-baby-monitor/): Use a spare iPhone, iPad or iPod touch as a video baby monitor. What you need, how to connect it with a QR code and where to place it by the crib.
+- [Baby monitor app for iPhone and iPad](https://nidomonitor.cc/en-US/iphone-baby-monitor/): Watch and listen to your baby on iPhone or iPad. Live video and sound, two-way talk, listening with the screen locked and several cameras on one screen.
+- [Watching your baby away from home](https://nidomonitor.cc/en-US/monitor-baby-away-from-home/): See and hear your baby when you're away from home, on mobile data or any Wi‑Fi. End-to-end encrypted, nothing stored on the server, nothing to set up.
+- [Cry detection and motion alerts](https://nidomonitor.cc/en-US/cry-and-motion-alerts/): How the baby station detects crying, loud sounds, motion in the crib and the baby leaving the crib, how alerts reach you, and how to avoid false alerts.
+- [Compatible devices](https://nidomonitor.cc/en-US/compatible-devices/): Baby station from iOS 13, parent device from iOS 15. The compatible iPhone, iPad and iPod touch models, plus Mac, Apple TV and Apple Watch.
+- [Baby monitor on Mac, Apple TV and Apple Watch](https://nidomonitor.cc/en-US/mac-apple-tv-apple-watch/): Watch your baby on a Mac, on the TV or on your wrist. What each device can do, how to connect it and which system version it needs.
+- [Baby monitor app or a dedicated baby monitor](https://nidomonitor.cc/en-US/app-vs-baby-monitor/): Spare iPhones as a baby monitor or a dedicated monitor: what an app gives you, its limitations, and when a dedicated monitor suits you better.
+- [Sleep and event diary](https://nidomonitor.cc/en-US/sleep-diary/): The baby monitor keeps a diary: every cry, sound and movement with a recording, your notes, and sleep by night, week and month. Stored on your devices.
+
 ## Frequently asked questions
 
 ### Do I need a separate camera?
@@ -186,3 +197,414 @@ If this policy changes, we'll update this page and the date above. Significant c
 ### Contact
 
 Email: autonomo.developer@proton.me
+
+## How to turn an old iPhone into a baby monitor
+
+https://nidomonitor.cc/en-US/old-phone-baby-monitor/
+
+Install Nido on the old iPhone and on your own phone. The old one stays by the crib as the camera and microphone, and you watch and listen on yours. They connect with a QR code over your Wi‑Fi, without an account.
+
+### What you need
+
+- An old iPhone, iPad or iPod touch with iOS 13 or later. It stays by the crib and needs no SIM card.
+- Your own iPhone or iPad with iOS 15 or later.
+- Home Wi‑Fi. Both devices must be on the same Wi‑Fi when you connect them.
+- A charger for the old phone, and ideally a small tripod.
+
+### Set it up
+
+1. Install Nido from the App Store on both devices.
+2. On your phone, choose **With me**, then **Create a family**. Enter a family name and add your child.
+3. Tap **Add a baby station**. Your phone shows a QR code. It works once, for 10 minutes.
+4. On the old iPhone, choose **In the nursery** and scan the code. On iOS 13 or 14, tap **Scan QR code**.
+5. Start monitoring on the old iPhone, or from your phone. You can switch between video and audio at any time.
+
+### Where to place the phone
+
+- About 3 feet (1 m) from the crib, facing it.
+- Out of the baby's reach, the cable too.
+- A small tripod keeps it steady, so it can't tip over or fall.
+- Upright or on its side: the picture is always the right way up.
+- Outline the crib on the screen. Motion inside the outline counts as the baby's, and you get an alert if the baby climbs out.
+
+### Keep it running all night
+
+- Keep the old phone on the charger. Monitoring all night uses a lot of power.
+- Leave Nido on screen. iOS stops the camera when an app goes to the background. The screen goes dark by itself after 30 seconds.
+- Turn on Airplane Mode, then turn Wi‑Fi back on. Calls and updates won't wake the phone or warm it up.
+- Video is sent only while someone is watching, so the phone stays cool.
+
+### Does the old phone need a SIM card or a phone plan?
+
+No. It only needs Wi‑Fi. Turn on Airplane Mode and then turn Wi‑Fi back on, so calls and updates don't disturb it.
+
+### Can I use an old iPad instead?
+
+Yes. An iPad with iPadOS 13 or later works as the baby station. With iPadOS 15 or later it can also be the parent device.
+
+### How far from the crib should the phone be?
+
+About 3 feet (1 m), facing the crib. Keep the phone and its cable out of the baby's reach.
+
+### Does the screen have to stay on all night?
+
+The app has to stay open, but the screen goes dark by itself, so it doesn't light up the room. Tap it to see the picture again.
+
+## Baby monitor app for iPhone and iPad
+
+https://nidomonitor.cc/en-US/iphone-baby-monitor/
+
+Nido is a baby monitor app: one iPhone or iPad stays by the crib, another stays with you. You get live video and sound, alerts for crying and motion, and two-way talk. Sound keeps playing when your phone is locked.
+
+### Video and audio
+
+- Live video and sound in real time, up to 1080p on newer devices.
+- Audio only when you don't need video. Switch on either device at any time.
+- Pinch to zoom up to 5×, or open the picture full screen.
+- Night light: turn on the screen or the flashlight of the phone by the crib, and set its brightness from your phone.
+
+### Two-way talk and video calls
+
+Tap **Talk** and your voice plays in the nursery right away. Tap again to stop. In video mode you can start a video call, so your child sees you too. Talk and video calls work at home over Wi‑Fi.
+
+### Listening with the screen locked
+
+- Sound from the nursery keeps playing when you lock your phone or open another app.
+- Video keeps playing in picture in picture over other apps.
+- On iOS 16.1 or later, the Lock Screen shows the status of every baby station.
+- Don't swipe Nido away in the app switcher: then live sound stops.
+- Allow notifications and let Nido through Focus. The app warns you if something could keep an alert from being heard.
+
+### Several cameras and several parents
+
+Put a phone in each room: all cameras appear on one screen. Every parent in the family can watch at the same time. By default, when one parent stops an alert, it stops on every phone.
+
+### Can an iPad be the parent screen?
+
+Yes. Any iPad with iPadOS 15 or later can watch and listen. An iPad with iPadOS 13 or later can be the baby station.
+
+### Will I hear my baby with the phone locked?
+
+Yes. Keep the app running in the background with the sound on. Sound from the nursery keeps playing on the lock screen.
+
+### Can two parents watch at the same time?
+
+Yes. Invite family members with a QR code. Everyone sees the same cameras and gets the same alerts.
+
+### Do I need an account?
+
+No. The devices connect with a QR code, with no sign-up.
+
+## Watching your baby away from home
+
+https://nidomonitor.cc/en-US/monitor-baby-away-from-home/
+
+When you leave home, Nido keeps working over the internet. Video, sound and alerts reach your phone on mobile data or any Wi‑Fi. Switching is automatic, and there is nothing to set up.
+
+### How it works
+
+- At home, your phone connects to the baby station directly over Wi‑Fi.
+- When the station isn't on the same network, the connection goes through our server. This takes a few seconds and happens by itself.
+- While a room is connected this way, it shows **Over the internet**.
+- When you come back home, it switches back to Wi‑Fi.
+
+### Encrypted, nothing stored
+
+- Video, sound and alerts are end-to-end encrypted. The keys come from your family's key, which the server never has.
+- The server passes the data on but can't see or hear it, and doesn't store it.
+- Recordings stay on the baby station and on your devices.
+- No account, email or password.
+
+### What you need
+
+- The baby station at home on Wi‑Fi with internet access, with Nido open.
+- Your phone with internet access: mobile data or any Wi‑Fi.
+- Add new devices at home: both must be on the same Wi‑Fi to scan the QR code. After that, they work anywhere.
+
+### Video quality and alerts
+
+- **Over the internet**, video quality adjusts to the connection by itself. You can also choose it on the picture, from 144p to 1080p, or **Sound only** to use less data.
+- Up to two parents away from home can watch the same camera at once.
+- Alerts reach your phone as notifications, even when the app is closed.
+- If the baby station loses its connection, you get an alert after 2 minutes.
+- Talk and video calls work only at home, over Wi‑Fi.
+
+### Do I need to set up my router, port forwarding or a VPN?
+
+No. Both devices connect to our server by themselves. There is nothing to configure.
+
+### Is video stored on a server?
+
+No. Recordings stay on the baby station and on the parents' devices. Away from home, video passes through our server end-to-end encrypted: the server can't see it and doesn't store it.
+
+### How much mobile data does it use?
+
+It depends on the video quality. Choose a lower quality or **Sound only** on the picture to use less data.
+
+### Does the baby station need mobile data?
+
+No. The baby station stays at home on your Wi‑Fi. Only the device you watch on can use mobile data.
+
+## Cry detection and motion alerts
+
+https://nidomonitor.cc/en-US/cry-and-motion-alerts/
+
+The phone by the crib listens and watches by itself. When it detects crying, a loud sound, motion in the crib or the baby climbing out, your phone sounds an alert right away and shows a clip of what happened.
+
+### What the baby station detects
+
+- Crying
+- Loud sounds
+- Talking
+- Motion in the crib (video mode)
+- Motion near the crib, for example when a parent comes in (video mode)
+- Baby out of the crib: the baby crosses the crib outline (video mode)
+For each kind you choose **Off**, **To diary** (saved without an alert) or **Notify**. By default, crying, loud sounds, motion in the crib and baby out of the crib send an alert. Talking and motion near the crib only go to the diary.
+
+### How alerts arrive
+
+- Your phone plays an alert sound and shows the alert screen with live video and a clip that starts a few seconds before the event.
+- To stop the sound, hold the button for 2 seconds. It appears in a different place each time, so you don't stop it half asleep.
+- For each type you choose the mode on your phone: **Until stopped**, **Once** or **Quiet** (a notification without sound). By default an alert plays once: about 20 seconds of sound that gets louder.
+- Notifications appear on the Lock Screen. On Apple Watch you get a strong vibration and sound.
+- By default, when one parent stops an alert, it stops on every phone.
+- You also get alerts when the baby station goes offline, is unplugged, runs low on battery or gets too hot.
+
+### Quiet start
+
+When monitoring starts, the station waits 2 minutes before it alerts you, so settling your child doesn't set it off. In that time events are only saved to the diary. If the baby is still crying when the time is up, you get an alert right away. Change it in **Quiet after start**: off, or 1 to 15 minutes.
+
+### When you're with the baby
+
+Tap **I'm here** when you go in. Events aren't recorded and alerts don't ring until you tap it again or the timer ends. In video mode the station can also pause by itself when it sees an adult near the crib (**Adult nearby**).
+
+### What affects accuracy
+
+- Placement: about 3 feet (1 m) from the crib, facing it, with the whole mattress in view.
+- The crib outline: trace the mattress, so motion in the crib is told apart from motion in the room.
+- Sensitivity: adjust **What counts as loud** and **Movement sensitivity** for each baby station.
+- Background noise, such as a fan: if it sets off alerts, change **What counts as loud**.
+- Light: turning a lamp or the flashlight on or off doesn't count as motion. Detection also works in the dark.
+- The iOS version of the baby station: crying and talking are recognized on iOS 15 and later. On iOS 13 and 14 it detects loud sounds and motion.
+
+### Will I hear an alert when my phone is on silent?
+
+Keep the app running with the sound on, allow notifications and let Nido through Focus. If something could keep an alert from being heard, such as Focus or low volume, the app warns you.
+
+### Why was there no alert right after I started monitoring?
+
+Quiet start: for the first 2 minutes, events only go to the diary. If the baby is still crying when the time is up, the alert comes right away. You can shorten it or turn it off.
+
+### Can I see what happened?
+
+Yes. Each event is saved with a recording that starts a few seconds before it: sound, or video with sound in video mode.
+
+### Does it monitor breathing?
+
+No. Nido doesn't measure breathing or other vital signs. It is not a medical device and does not replace adult supervision.
+
+## Compatible devices
+
+https://nidomonitor.cc/en-US/compatible-devices/
+
+The device by the crib needs iOS 13 or later. The device you watch on needs iOS 15 or later. That covers every iPhone from the iPhone 6s and iPhone SE (1st generation), the iPod touch (7th generation), and the iPad Air 2, iPad mini 4 and newer.
+
+### Requirements by role
+
+- Baby station: iPhone, iPad or iPod touch with iOS 13 or iPadOS 13 or later.
+- Parent device: iPhone, iPad or iPod touch with iOS 15 or iPadOS 15 or later.
+- Mac with macOS 13 or later: parent device.
+- Apple Watch with watchOS 9 or later, paired with a parent's iPhone.
+- Apple TV with tvOS 17 or later: for watching only.
+
+### iPhone
+
+- iPhone 6s and iPhone 6s Plus
+- iPhone SE (1st generation) and every later iPhone SE
+- iPhone 7 and iPhone 7 Plus
+- iPhone 8 and iPhone 8 Plus
+- iPhone X, iPhone XR, iPhone XS and iPhone XS Max
+- iPhone 11 and every later iPhone
+
+### iPad and iPod touch
+
+- iPad Air 2 and later
+- iPad mini 4 and later
+- iPad (5th generation) and later
+- Every iPad Pro
+- iPod touch (7th generation)
+All these models can be the baby station. With iOS 15 or iPadOS 15 or later they can also be the parent device.
+
+### Devices that stay on iOS 13 or 14
+
+Every device that runs iOS 13 can be updated to iOS 15. If one stays on iOS 13 or 14, it works only as the baby station, with a simpler screen. It detects loud sounds and motion. Crying and talking are recognized from iOS 15.
+
+### Devices that don't work
+
+The iPhone 6, iPhone 6 Plus, iPhone 5s and older, the iPad Air (1st generation), iPad mini 2 and iPad mini 3, and the iPod touch (6th generation) and older stop at iOS 12. The app can't run on them.
+
+### Can an iPhone 6 be the baby station?
+
+No. The iPhone 6 stops at iOS 12, and the app needs iOS 13 or later. The oldest iPhones that work are the iPhone 6s and the iPhone SE (1st generation).
+
+### Can I mix iPhone and iPad?
+
+Yes. Any compatible iPhone, iPad or iPod touch can be the baby station, and any iPhone or iPad with iOS 15 or later can watch it.
+
+### Can a Mac be the baby station?
+
+No. A Mac is a parent device only. The baby station is an iPhone, iPad or iPod touch.
+
+### Does it work on Android?
+
+No. Nido is for iPhone, iPad, iPod touch, Mac, Apple Watch and Apple TV only.
+
+## Baby monitor on Mac, Apple TV and Apple Watch
+
+https://nidomonitor.cc/en-US/mac-apple-tv-apple-watch/
+
+Besides an iPhone or iPad, you can watch the baby station on a Mac, on Apple TV and on Apple Watch. The Mac does everything the parent app does, Apple TV shows every room on the big screen, and Apple Watch brings alerts to your wrist.
+
+### Mac
+
+- Everything the parent app on iPhone does: live video and sound, alerts, talk and video calls, history, sleep, family and station settings.
+- An icon in the menu bar shows that all is well. From there you can turn the sound off. It keeps working with every window closed.
+- A floating window with one room stays above other windows while you work.
+- Alerts appear over every window and full-screen app. To stop one, hold the button or the space bar for 2 seconds.
+- The Mac doesn't go to sleep by itself while monitoring.
+- Needs macOS 13 or later. To connect, the Mac shows a QR code. On your phone, open **Family** and choose **Add a Mac**.
+
+### Apple TV
+
+- Every room on the TV screen, with sound through the TV speakers.
+- Turn each room's sound on or off. Play/Pause on the remote turns all sound on or off.
+- While the app is open, alerts sound and the room flashes. Alerts always reach the parents' phones too.
+- For watching only: no talk, no video calls, no settings or sleep statistics.
+- Works at home and over the internet, like a phone.
+- Needs tvOS 17 or later. To connect, Apple TV shows a QR code. On your phone, open **Family** and choose **Add Apple TV**.
+
+### Apple Watch
+
+- Alerts with a strong vibration and sound. Stop them on the watch with the same 2-second hold.
+- The list of baby stations and their status.
+- Live sound and picture from a station while the app is open on the watch. The picture updates about once a second.
+- Works through your iPhone, which must be nearby. Needs watchOS 9 or later.
+
+### Can Apple TV be the only device I watch on?
+
+No. Apple TV is an extra screen. Alerts always go to the parents' phones as well, because a TV can be off or asleep.
+
+### Can I talk to my baby from Apple TV?
+
+No. Apple TV is for watching and listening. Use your iPhone, iPad or Mac to talk.
+
+### Does Apple Watch need its own connection?
+
+No. It works through your paired iPhone, which needs to be nearby.
+
+### Can a Mac be the baby station?
+
+No. A Mac is a parent device only.
+
+## Baby monitor app or a dedicated baby monitor
+
+https://nidomonitor.cc/en-US/app-vs-baby-monitor/
+
+A spare iPhone with Nido does most of what a dedicated video baby monitor does, and a few things more. It also has limits: it needs Wi‑Fi, and the phone by the crib must stay on the charger with the app open.
+
+### What the app gives you
+
+- No extra hardware if you have a spare iPhone, iPad or iPod touch.
+- Watch on every parent's phone, an iPad, a Mac, Apple Watch or Apple TV, several at once.
+- Alerts for crying, motion and the baby leaving the crib, with a clip of each event.
+- A diary of events and sleep by night, week and month.
+- Watching away from home over the internet, end-to-end encrypted.
+- A camera in each room, all on one screen.
+
+### Limitations
+
+- It needs Wi‑Fi at home. Many dedicated monitors use their own radio link and work without a network.
+- The phone by the crib must stay on the charger. Monitoring all night uses a lot of power.
+- The app must stay on screen on the baby station: iOS stops the camera when an app goes to the background. The screen goes dark by itself.
+- On your phone, don't close the app in the app switcher, or live sound stops.
+- Phones have no infrared night vision. In a dark room you can turn on the screen or the flashlight of the phone by the crib as a night light.
+- iOS can keep an alert from being heard in Focus or during a phone call. The app warns you when it notices a problem.
+
+### When a dedicated monitor suits you better
+
+- There is no Wi‑Fi in your home, or it often drops.
+- You have no spare iPhone, iPad or iPod touch.
+- You want a breathing or movement sensor pad. Nido has none.
+
+### Not a medical device
+
+Neither an app nor a typical baby monitor replaces adult supervision. Nido doesn't measure breathing or other vital signs.
+
+### Does a phone baby monitor work without Wi‑Fi?
+
+No. At home the devices connect over Wi‑Fi. Away from home your phone can use mobile data, but the baby station needs Wi‑Fi with internet access.
+
+### Will the old phone overheat?
+
+The app lowers video quality when the phone gets warm and sends video only while someone is watching. Sound and sound detection always keep working.
+
+### Can I use both an app and a dedicated monitor?
+
+Yes. They don't interfere with each other. For example, a dedicated monitor in one room and an old iPhone in another.
+
+### Is a baby monitor app a medical device?
+
+No. Nido helps you keep an ear and an eye on your child, but it doesn't measure breathing or vital signs and doesn't replace adult supervision.
+
+## Sleep and event diary
+
+https://nidomonitor.cc/en-US/sleep-diary/
+
+Everything the baby station notices goes into the Diary, with a recording of each event. From the time the station is monitoring, Nido also works out your child's sleep: when they fell asleep, how often they woke up and the longest stretch.
+
+### What is recorded
+
+- Every event: crying, loud sounds, talking, motion and the baby leaving the crib, with the time and length.
+- A recording of each event that starts a few seconds before it: sound, or video with sound in video mode.
+- Your notes, and tags in one tap: **Fed**, **Diaper**, **Teething**, **Medicine** and more.
+- When a parent was with the baby: **I'm here**, or an adult seen near the crib.
+- Save a recording to Photos or Files, or share it.
+
+### Sleep
+
+- Sleep is counted while monitoring is on. Start it when your child goes to sleep. Naps count too.
+- Falling asleep: sleep begins after the first 5 minutes without crying or a parent by the crib.
+- Wake-ups: crying, leaving the crib or a parent with the baby. Loud sounds and talking stay in the event list.
+- Longest stretch: the longest time asleep at night without crying, sounds, movement or a parent by the crib.
+- Events by hour of the night.
+- You can correct bedtime and wake-up time by hand. The whole family sees the change.
+
+### Day, week and month
+
+Switch between **Day**, **Week** and **Month**. Weeks and months show sleep, wake-ups and crying, compared with the period before.
+
+### Clearing the history
+
+In the **Diary**, choose **Clear History…** to delete one day or all of it. Events, recordings, notes and sleep data are deleted on all family devices and baby stations, with no trace. This can't be undone. A baby station that is offline is cleared when it connects again.
+
+### Privacy
+
+- The diary is stored on the baby stations and on the parents' devices, not in the cloud.
+- Every parent in the family sees the same diary. Notes show who wrote them, and only the author can edit or delete a note.
+- When the baby station runs low on storage, the oldest recordings are deleted first, except recordings with notes.
+
+### Is the diary uploaded to the cloud?
+
+No. Events, recordings and notes stay on the baby stations and the parents' devices.
+
+### How does the app know when my baby fell asleep?
+
+Sleep starts after the first 5 minutes of monitoring without crying, leaving the crib or a parent by the crib. You can correct bedtime and wake-up time by hand.
+
+### Can I delete the whole history?
+
+Yes. In the **Diary**, choose **Clear History…** and pick a day or all of it. Everything is deleted on every family device.
+
+### Does the diary give medical advice?
+
+No. It shows what happened and how it compares with earlier nights, without medical advice.

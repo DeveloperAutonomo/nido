@@ -43,6 +43,17 @@ The devices connect with a QR code, no sign-up.
 - App Store: https://apps.apple.com/app/id6839413366
 - Other languages: https://nidomonitor.cc/ (pages at https://nidomonitor.cc/<language>/, e.g. https://nidomonitor.cc/de-DE/, https://nidomonitor.cc/ja/)
 
+## Guides
+
+- [How to turn an old iPhone into a baby monitor](https://nidomonitor.cc/en-US/old-phone-baby-monitor/): Use a spare iPhone, iPad or iPod touch as a video baby monitor. What you need, how to connect it with a QR code and where to place it by the crib.
+- [Baby monitor app for iPhone and iPad](https://nidomonitor.cc/en-US/iphone-baby-monitor/): Watch and listen to your baby on iPhone or iPad. Live video and sound, two-way talk, listening with the screen locked and several cameras on one screen.
+- [Watching your baby away from home](https://nidomonitor.cc/en-US/monitor-baby-away-from-home/): See and hear your baby when you're away from home, on mobile data or any Wi‑Fi. End-to-end encrypted, nothing stored on the server, nothing to set up.
+- [Cry detection and motion alerts](https://nidomonitor.cc/en-US/cry-and-motion-alerts/): How the baby station detects crying, loud sounds, motion in the crib and the baby leaving the crib, how alerts reach you, and how to avoid false alerts.
+- [Compatible devices](https://nidomonitor.cc/en-US/compatible-devices/): Baby station from iOS 13, parent device from iOS 15. The compatible iPhone, iPad and iPod touch models, plus Mac, Apple TV and Apple Watch.
+- [Baby monitor on Mac, Apple TV and Apple Watch](https://nidomonitor.cc/en-US/mac-apple-tv-apple-watch/): Watch your baby on a Mac, on the TV or on your wrist. What each device can do, how to connect it and which system version it needs.
+- [Baby monitor app or a dedicated baby monitor](https://nidomonitor.cc/en-US/app-vs-baby-monitor/): Spare iPhones as a baby monitor or a dedicated monitor: what an app gives you, its limitations, and when a dedicated monitor suits you better.
+- [Sleep and event diary](https://nidomonitor.cc/en-US/sleep-diary/): The baby monitor keeps a diary: every cry, sound and movement with a recording, your notes, and sleep by night, week and month. Stored on your devices.
+
 ## Optional
 
 - Full text of the site in English: https://nidomonitor.cc/llms-full.txt
