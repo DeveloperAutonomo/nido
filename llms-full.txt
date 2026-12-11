@@ -126,7 +126,7 @@ No. Nido helps you keep an ear and an eye on your child but does not replace adu
 
 ## Privacy Policy
 
-Last updated: 3 December 2026
+Last updated: 11 December 2026
 
 ### The short version
 
@@ -150,7 +150,12 @@ The server stores:
 • the date until which the family's Premium is valid and the start of its free days;
 • for each alarm: a random ID, its kind (such as sound, motion or station offline) and the time, for 24 hours;
 • how much data passed through for the family each day, for 30 days.
+• for each session of listening or watching through the server: when it started, how long it lasted and how much data passed, for 90 days, so that we can see how the service is used.
 It stores no names, recordings, notes, photos or IP addresses. Your IP address is used only while you are connected, to limit connection attempts. The server's logs record only kinds of events and counts, without IDs or addresses, and are kept for 7 days. Backup copies of the server's database are kept on the same server for 7 days.
+
+### Anonymous usage statistics
+
+To find problems and see where Nido is hard to use, each device sends our server, from time to time, a few counters: which steps of setup and use it has reached; how many times a connection to a baby station started, dropped or came back; for how many minutes it listened or kept monitoring; how many alarms and push notifications arrived; interrupted sound, overheating, crashes and hangs as reported by iOS; and whether notifications, the microphone, the camera or the local network are turned off. A report contains only these counts, the versions of Nido and of the system, the type of device (iPhone, iPad or Mac) and its role (parent or baby station): no ID, name, location or anything else that could tell one device from another, so the counts of all users are simply added together. The server keeps these daily totals for 400 days. Your IP address is used only while a report is received, to limit how often reports are accepted, and is not stored. Until a report is sent, the counts wait on the device. You can turn this off on each device in Settings → Anonymous statistics; then nothing is collected or sent.
 
 ### Alarms through Apple
 
@@ -184,7 +189,7 @@ Nido is an app for parents and caregivers. Pictures and sounds of children stay 
 ### Keeping and deleting data
 
 On your devices, data stays until you delete it: erase recordings on a baby station, remove a device or a child in Family, leave the family, or delete the app. Removing a device from the family changes the family's key, so the device can no longer connect, and its entry and push token on our server are deleted at once (if the parent's phone is offline at that moment, as soon as it connects again).
-On the server, alarm IDs are deleted after 24 hours, data counts after 30 days, and a push token after 60 days without being renewed or as soon as Apple reports it invalid. When a parent leaves the family, that phone's entry and push token are deleted. When the last parent leaves, the family is deleted, and with it everything the server keeps for it: random IDs, public keys, push tokens, the IDs of removed devices, data counts and the Premium date. A family that no device has connected to for 180 days is deleted the same way, unless its Premium is still valid. Only the start of the family's free days stays, under its former random ID, so that free days can't be started again; it contains no names or contact details.
+On the server, alarm IDs are deleted after 24 hours, data counts after 30 days, session records after 90 days, and a push token after 60 days without being renewed or as soon as Apple reports it invalid. When a parent leaves the family, that phone's entry and push token are deleted. When the last parent leaves, the family is deleted, and with it everything the server keeps for it: random IDs, public keys, push tokens, the IDs of removed devices, data counts, session records and the Premium date. A family that no device has connected to for 180 days is deleted the same way, unless its Premium is still valid. Only the start of the family's free days stays, under its former random ID, so that free days can't be started again; it contains no names or contact details.
 
 ### Your rights
 
